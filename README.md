@@ -105,6 +105,30 @@ OSMR (EXP-312, macOS) is [no longer offered](https://help.offsec.com/hc/en-us/ar
 
 For Japanese speakers, [GMO Cybersecurity by Ierae](https://gmo-cybersecurity.com/service/ierae-academy/oscp/) offers an OSCP course in Japanese.
 
+### HackTricks Training
+
+Hands-on cloud, Kubernetes, and Linux courses from the HackTricks team. See the [full list](https://hacktricks-training.com/courses/).
+
+#### Cloud and Kubernetes red teaming
+
+| Target | Apprentice (certificate of completion) | Expert (certification exam) |
+|---|---|---|
+| AWS | [ARTA](https://hacktricks-training.com/courses/arta/) | [ARTE](https://hacktricks-training.com/courses/arte/) |
+| Azure / Entra ID | [AzRTA](https://hacktricks-training.com/courses/azrta/) | [AzRTE](https://hacktricks-training.com/courses/azrte/) |
+| GCP / Google Workspace | [GRTA](https://hacktricks-training.com/courses/grta/) | [GRTE](https://hacktricks-training.com/courses/grte/) |
+| Kubernetes | [KRTA](https://hacktricks-training.com/courses/krta/) | [KRTE](https://hacktricks-training.com/courses/krte/) |
+
+Apprentice is the introductory part of the matching Expert course. Expert also starts from the basics and does not require Apprentice first.
+
+#### Linux
+
+| Certification | Focus |
+|---|---|
+| [LHE](https://hacktricks-training.com/courses/lhe/): Linux Hardening Expert | Linux hardening and privilege escalation |
+| [LEE](https://hacktricks-training.com/courses/lee/): Linux Exploitation Expert | Exploit development: userland, heap, ARM, kernel, and browser |
+
+Two achievement certifications are awarded for completing a set: **CRTE** (Cloud Red Team Expert) for ARTE, AzRTE, and GRTE, and **LE** (Linux Expert) for LHE and LEE.
+
 ### IPA (Japan)
 
 [Registered Information Security Specialist Examination](https://www.ipa.go.jp/shiken/kubun/sc.html) (情報処理安全確保支援士試験): a Japanese national exam covering security management, risk assessment, and incident response. There are no eligibility requirements. It moves to computer-based testing in fiscal year 2026.

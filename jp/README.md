@@ -105,6 +105,30 @@ OSMR(EXP-312、macOS)は2025年11月に試験の提供が[終了しました](ht
 
 [GMOサイバーセキュリティ byイエラエ](https://gmo-cybersecurity.com/service/ierae-academy/oscp/)が、日本語でOSCP取得コースを提供しています。
 
+### HackTricks Training
+
+HackTricksのチームによる、クラウド、Kubernetes、Linuxのハンズオンコースです。[コースの一覧](https://hacktricks-training.com/courses/)
+
+#### クラウド・Kubernetesのレッドチーム
+
+| 対象 | Apprentice(修了証) | Expert(認定試験あり) |
+|---|---|---|
+| AWS | [ARTA](https://hacktricks-training.com/courses/arta/) | [ARTE](https://hacktricks-training.com/courses/arte/) |
+| Azure / Entra ID | [AzRTA](https://hacktricks-training.com/courses/azrta/) | [AzRTE](https://hacktricks-training.com/courses/azrte/) |
+| GCP / Google Workspace | [GRTA](https://hacktricks-training.com/courses/grta/) | [GRTE](https://hacktricks-training.com/courses/grte/) |
+| Kubernetes | [KRTA](https://hacktricks-training.com/courses/krta/) | [KRTE](https://hacktricks-training.com/courses/krte/) |
+
+Apprenticeは、対応するExpertコースの入門部分です。Expertも基礎から始まるので、Apprenticeを先に修了する必要はありません。
+
+#### Linux
+
+| 資格 | 内容 |
+|---|---|
+| [LHE](https://hacktricks-training.com/courses/lhe/): Linux Hardening Expert | Linuxの堅牢化と権限昇格 |
+| [LEE](https://hacktricks-training.com/courses/lee/): Linux Exploitation Expert | エクスプロイト開発(ユーザーランド、ヒープ、ARM、カーネル、ブラウザ) |
+
+複数の資格をそろえると授与される称号もあります。**CRTE**(Cloud Red Team Expert)はARTE、AzRTE、GRTEの3つ、**LE**(Linux Expert)はLHEとLEEの2つが条件です。
+
 ### IPA
 
 [情報処理安全確保支援士試験](https://www.ipa.go.jp/shiken/kubun/sc.html)(旧 情報セキュリティスペシャリスト試験): セキュリティ管理、リスク評価、インシデント対応などを問う国家試験です。受験資格の制限はありません。2026年度からCBT方式に移行します。
