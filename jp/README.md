@@ -260,74 +260,72 @@ Apprenticeは、対応するExpertコースの入門部分です。Expertも基�
 
 ## 書籍
 
-⭐は個人的な評価(5段階)です。「-」は未評価です。
-
 ### プログラミング
 
-| 書籍 | 評価 | コメント |
-|---|---|---|
-| [リーダブルコード ―より良いコードを書くためのシンプルで実践的なテクニック](https://www.amazon.co.jp/dp/4873115655) | ⭐⭐⭐ | 「関数で複数のreturn文を使ってはいけないと思っている人がいる。アホくさ。」([元ネタ](https://x.com/Comamoca_/status/1562716789254934528)) |
-| [サイバーセキュリティプログラミング 第2版 ―Pythonで学ぶハッカーの思考](https://www.amazon.co.jp/dp/4873119731) | - | - |
+| 書籍 | コメント |
+|---|---|
+| [リーダブルコード ―より良いコードを書くためのシンプルで実践的なテクニック](https://www.amazon.co.jp/dp/4873115655) | 「関数で複数のreturn文を使ってはいけないと思っている人がいる。アホくさ。」([元ネタ](https://x.com/Comamoca_/status/1562716789254934528)) |
+| [サイバーセキュリティプログラミング 第2版 ―Pythonで学ぶハッカーの思考](https://www.amazon.co.jp/dp/4873119731) | - |
 
 ### ネットワーク
 
-| 書籍 | 評価 | コメント |
-|---|---|---|
-| [マスタリングTCP/IP 入門編(第6版)](https://www.amazon.co.jp/dp/B0827QNDNT) | ⭐⭐⭐⭐ | - |
-| [マスタリングTCP/IP 情報セキュリティ編(第2版)](https://www.amazon.co.jp/dp/B0B55YNL58) | ⭐⭐⭐⭐ | - |
+| 書籍 | コメント |
+|---|---|
+| [マスタリングTCP/IP 入門編(第6版)](https://www.amazon.co.jp/dp/B0827QNDNT) | - |
+| [マスタリングTCP/IP 情報セキュリティ編(第2版)](https://www.amazon.co.jp/dp/B0B55YNL58) | - |
 
 ### バイナリエクスプロイト・リバースエンジニアリング
 
-| 書籍 | 評価 | コメント |
-|---|---|---|
-| [解題pwnable セキュリティコンテストに挑戦しよう!](https://www.amazon.co.jp/dp/B08Q3JKBR3) | ⭐⭐⭐⭐⭐ | 簡単なBoFからHeapまで広く解説されている、ksnさんの同人誌が商用化された本 |
-| [解析魔法少女 美咲ちゃん マジカル・オープン!](https://www.amazon.co.jp/dp/4798008532) | ⭐⭐⭐⭐⭐ | 妹との会話形式で、バイナリのクラッキング手法を解説してくれる良本 |
-| [Hacking: 美しき策謀 第2版 ―脆弱性攻撃の理論と実際](https://www.amazon.co.jp/dp/4873115140) | ⭐⭐⭐⭐ | 主にFSBの手法について解説されている本。思考方法が良いと言われている |
-| [デバッガによるx86プログラム解析入門【x64対応版】](https://www.amazon.co.jp/dp/B07H2VDJYD) | ⭐⭐⭐⭐ | - |
-| [リバースエンジニアリングツールGhidra実践ガイド](https://www.amazon.co.jp/dp/B08GFXDL8S) | ⭐⭐ | Ghidraの使い方の本。正直、使いながら覚えたほうがいい。知らない便利な機能が見つかるかも |
+| 書籍 | コメント |
+|---|---|
+| [解題pwnable セキュリティコンテストに挑戦しよう!](https://www.amazon.co.jp/dp/B08Q3JKBR3) | 簡単なBoFからHeapまで広く解説されている、ksnさんの同人誌が商用化された本 |
+| [解析魔法少女 美咲ちゃん マジカル・オープン!](https://www.amazon.co.jp/dp/4798008532) | 妹との会話形式で、バイナリのクラッキング手法を解説してくれる良本 |
+| [Hacking: 美しき策謀 第2版 ―脆弱性攻撃の理論と実際](https://www.amazon.co.jp/dp/4873115140) | 主にFSBの手法について解説されている本。思考方法が良いと言われている |
+| [デバッガによるx86プログラム解析入門【x64対応版】](https://www.amazon.co.jp/dp/B07H2VDJYD) | - |
+| [リバースエンジニアリングツールGhidra実践ガイド](https://www.amazon.co.jp/dp/B08GFXDL8S) | Ghidraの使い方の本。正直、使いながら覚えたほうがいい。知らない便利な機能が見つかるかも |
 
 ### マルウェア解析
 
-| 書籍 | 評価 | コメント |
-|---|---|---|
-| [マルウエアの教科書 増補改訂版](https://www.amazon.co.jp/dp/B0CF3XKGR4) | ⭐⭐⭐⭐ | マルウェアの基本からアンチウイルス回避の手法まで書いてあって勉強になった |
+| 書籍 | コメント |
+|---|---|
+| [マルウエアの教科書 増補改訂版](https://www.amazon.co.jp/dp/B0CF3XKGR4) | マルウェアの基本からアンチウイルス回避の手法まで書いてあって勉強になった |
 
 ### 暗号
 
-| 書籍 | 評価 | コメント |
-|---|---|---|
-| [暗号技術入門 第3版 秘密の国のアリス](https://www.amazon.co.jp/dp/B015643CPE) | ⭐⭐⭐⭐ | 通称アリス本。入門におすすめ |
+| 書籍 | コメント |
+|---|---|
+| [暗号技術入門 第3版 秘密の国のアリス](https://www.amazon.co.jp/dp/B015643CPE) | 通称アリス本。入門におすすめ |
 
 ### ペネトレーションテスト
 
-| 書籍 | 評価 | コメント |
-|---|---|---|
-| [サイバーセキュリティテスト完全ガイド ~Kali Linuxによるペネトレーションテスト~](https://www.amazon.co.jp/dp/4839959552) | ⭐⭐⭐⭐ | 入門書としてとても良い。1版と2版で内容がかなり変わるが、2版でよいと思う |
-| [Pentesting Active Directory and Windows-based Infrastructure](https://www.amazon.co.jp/dp/1804611360) | ⭐⭐⭐⭐ | オンプレADに対する攻撃が網羅的に書いてある |
-| [権限上々↑↑](https://booth.pm/ja/items/4837707) | ⭐⭐⭐⭐ | Windowsの権限昇格に焦点を当てた解説書。セキュリティの基礎知識と、悪用事例もある権限昇格の例を3つ解説 |
-| [Evading EDR: The Definitive Guide to Defeating Endpoint Detection Systems](https://www.amazon.co.jp/dp/B0BZH1RTVB) | ⭐⭐⭐ | - |
-| [ミミミミミッミ](https://booth.pm/ja/items/1861943) | ⭐⭐⭐ | 認証情報の窃取に悪用されてきたMimikatzを、基本原理から検出回避方法まで徹底解説 |
+| 書籍 | コメント |
+|---|---|
+| [サイバーセキュリティテスト完全ガイド ~Kali Linuxによるペネトレーションテスト~](https://www.amazon.co.jp/dp/4839959552) | 入門書としてとても良い。1版と2版で内容がかなり変わるが、2版でよいと思う |
+| [Pentesting Active Directory and Windows-based Infrastructure](https://www.amazon.co.jp/dp/1804611360) | オンプレADに対する攻撃が網羅的に書いてある |
+| [権限上々↑↑](https://booth.pm/ja/items/4837707) | Windowsの権限昇格に焦点を当てた解説書。セキュリティの基礎知識と、悪用事例もある権限昇格の例を3つ解説 |
+| [Evading EDR: The Definitive Guide to Defeating Endpoint Detection Systems](https://www.amazon.co.jp/dp/B0BZH1RTVB) | - |
+| [ミミミミミッミ](https://booth.pm/ja/items/1861943) | 認証情報の窃取に悪用されてきたMimikatzを、基本原理から検出回避方法まで徹底解説 |
 
 ### OSINT
 
-| 書籍 | 評価 | コメント |
-|---|---|---|
-| [サイバー攻撃から企業システムを守る! OSINT実践ガイド](https://www.amazon.co.jp/dp/B0CQ1SPPQR) | - | - |
+| 書籍 | コメント |
+|---|---|
+| [サイバー攻撃から企業システムを守る! OSINT実践ガイド](https://www.amazon.co.jp/dp/B0CQ1SPPQR) | - |
 
 ### CTFの本
 
-| 書籍 | 評価 | コメント |
-|---|---|---|
-| [セキュリティコンテストチャレンジブック CTFで学ぼう!情報を守るための戦い方](https://www.amazon.co.jp/dp/B017X3D3GE) | ⭐⭐⭐ | この中ではもっとも入門的な本 |
-| [セキュリティコンテストのためのCTF問題集](https://www.amazon.co.jp/dp/B074888F88) | ⭐⭐⭐ | - |
-| [入門セキュリティコンテスト ―― CTFを解きながら学ぶ実戦技術](https://www.amazon.co.jp/dp/4297131803) | ⭐⭐ | 基礎中の基礎しか書いていない |
-| [CTF特训营:技术详解、解题方法与竞赛技巧](https://www.amazon.co.jp/dp/7111657357) | ⭐⭐ | 中国語で内容も高度なため、初心者にはおすすめできない。ひと昔前のCTFをWeb、Pwnなど全ジャンルでかなり網羅していて、KoHの解説もある |
+| 書籍 | コメント |
+|---|---|
+| [セキュリティコンテストチャレンジブック CTFで学ぼう!情報を守るための戦い方](https://www.amazon.co.jp/dp/B017X3D3GE) | この中ではもっとも入門的な本 |
+| [セキュリティコンテストのためのCTF問題集](https://www.amazon.co.jp/dp/B074888F88) | - |
+| [入門セキュリティコンテスト ―― CTFを解きながら学ぶ実戦技術](https://www.amazon.co.jp/dp/4297131803) | 基礎中の基礎しか書いていない |
+| [CTF特训营:技术详解、解题方法与竞赛技巧](https://www.amazon.co.jp/dp/7111657357) | 中国語で内容も高度なため、初心者にはおすすめできない。ひと昔前のCTFをWeb、Pwnなど全ジャンルでかなり網羅していて、KoHの解説もある |
 
 ### 物理セキュリティ
 
-| 書籍 | 評価 | コメント |
-|---|---|---|
-| [物理セキュリティの実践 (ハッカーの技術書)](https://www.amazon.co.jp/dp/4781702562) | - | - |
+| 書籍 | コメント |
+|---|---|
+| [物理セキュリティの実践 (ハッカーの技術書)](https://www.amazon.co.jp/dp/4781702562) | - |
 
 ## 参考サイト
 
