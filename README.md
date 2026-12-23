@@ -260,12 +260,74 @@ Many of these publish their talks for free. Check each site for current dates an
 
 ## Books
 
-All of these are in Japanese.
+Books are in Japanese unless noted. Stars are my personal ratings out of five; "-" means not rated.
 
-- [入門セキュリティコンテスト ―― CTFを解きながら学ぶ実戦技術](https://www.amazon.co.jp/dp/4297131803) (introduction to CTFs)
-- [サイバーセキュリティプログラミング 第2版 ―Pythonで学ぶハッカーの思考](https://www.amazon.co.jp/dp/4873119731) (Japanese edition of *Black Hat Python*, 2nd edition)
-- [物理セキュリティの実践 (ハッカーの技術書)](https://www.amazon.co.jp/dp/4781702562) (physical security)
-- [解析魔法少女 美咲ちゃん マジカル・オープン!](https://www.amazon.co.jp/dp/4798008532) (reverse engineering)
+### Programming
+
+| Book | Rating | Comment |
+|---|---|---|
+| [リーダブルコード ―より良いコードを書くためのシンプルで実践的なテクニック](https://www.amazon.co.jp/dp/4873115655) (The Art of Readable Code) | ⭐⭐⭐ | Known for calling the "never use multiple return statements" rule nonsense ([source](https://x.com/Comamoca_/status/1562716789254934528)) |
+| [サイバーセキュリティプログラミング 第2版 ―Pythonで学ぶハッカーの思考](https://www.amazon.co.jp/dp/4873119731) (Black Hat Python, 2nd edition) | - | - |
+
+### Networking
+
+| Book | Rating | Comment |
+|---|---|---|
+| [マスタリングTCP/IP 入門編(第6版)](https://www.amazon.co.jp/dp/B0827QNDNT) (Mastering TCP/IP: Introduction) | ⭐⭐⭐⭐ | - |
+| [マスタリングTCP/IP 情報セキュリティ編(第2版)](https://www.amazon.co.jp/dp/B0B55YNL58) (Mastering TCP/IP: Information Security) | ⭐⭐⭐⭐ | - |
+
+### Binary exploitation and reverse engineering
+
+| Book | Rating | Comment |
+|---|---|---|
+| [解題pwnable セキュリティコンテストに挑戦しよう!](https://www.amazon.co.jp/dp/B08Q3JKBR3) (Pwnable challenges explained) | ⭐⭐⭐⭐⭐ | Covers simple buffer overflows through heap exploitation; a commercial edition of a self-published book by ksn |
+| [解析魔法少女 美咲ちゃん マジカル・オープン!](https://www.amazon.co.jp/dp/4798008532) (Reverse engineering and cracking) | ⭐⭐⭐⭐⭐ | A great book that teaches binary cracking through conversations with a little sister |
+| [Hacking: 美しき策謀 第2版 ―脆弱性攻撃の理論と実際](https://www.amazon.co.jp/dp/4873115140) (Hacking: The Art of Exploitation, 2nd edition) | ⭐⭐⭐⭐ | Mainly covers format string bugs; well regarded for the mindset it teaches |
+| [デバッガによるx86プログラム解析入門【x64対応版】](https://www.amazon.co.jp/dp/B07H2VDJYD) (x86/x64 program analysis with a debugger) | ⭐⭐⭐⭐ | - |
+| [リバースエンジニアリングツールGhidra実践ガイド](https://www.amazon.co.jp/dp/B08GFXDL8S) (Practical guide to Ghidra) | ⭐⭐ | Honestly, Ghidra is better learned by using it, but you may discover handy features here |
+
+### Malware analysis
+
+| Book | Rating | Comment |
+|---|---|---|
+| [マルウエアの教科書 増補改訂版](https://www.amazon.co.jp/dp/B0CF3XKGR4) (The malware textbook, expanded edition) | ⭐⭐⭐⭐ | Informative, from malware basics to antivirus evasion |
+
+### Cryptography
+
+| Book | Rating | Comment |
+|---|---|---|
+| [暗号技術入門 第3版 秘密の国のアリス](https://www.amazon.co.jp/dp/B015643CPE) (Introduction to cryptography, 3rd edition) | ⭐⭐⭐⭐ | Known as the "Alice book"; recommended for beginners |
+
+### Penetration testing
+
+| Book | Rating | Comment |
+|---|---|---|
+| [サイバーセキュリティテスト完全ガイド ~Kali Linuxによるペネトレーションテスト~](https://www.amazon.co.jp/dp/4839959552) (Penetration testing with Kali Linux) | ⭐⭐⭐⭐ | A very good introduction; the two editions differ a lot, and the 2nd is the one to get |
+| [Pentesting Active Directory and Windows-based Infrastructure](https://www.amazon.co.jp/dp/1804611360) (*in English*) | ⭐⭐⭐⭐ | Comprehensive coverage of attacks on on-premises Active Directory |
+| [権限上々↑↑](https://booth.pm/ja/items/4837707) (Windows privilege escalation) | ⭐⭐⭐⭐ | Windows security fundamentals and three privilege escalation examples, including ones abused in the wild |
+| [Evading EDR: The Definitive Guide to Defeating Endpoint Detection Systems](https://www.amazon.co.jp/dp/B0BZH1RTVB) (*in English*) | ⭐⭐⭐ | - |
+| [ミミミミミッミ](https://booth.pm/ja/items/1861943) (Mimikatz) | ⭐⭐⭐ | In-depth look at Mimikatz, from how it works to detection evasion |
+
+### OSINT
+
+| Book | Rating | Comment |
+|---|---|---|
+| [サイバー攻撃から企業システムを守る! OSINT実践ガイド](https://www.amazon.co.jp/dp/B0CQ1SPPQR) (Practical OSINT for defending corporate systems) | - | - |
+
+### CTF books
+
+| Book | Rating | Comment |
+|---|---|---|
+| [セキュリティコンテストチャレンジブック CTFで学ぼう!情報を守るための戦い方](https://www.amazon.co.jp/dp/B017X3D3GE) (CTF challenge book) | ⭐⭐⭐ | The most beginner-friendly book on this list |
+| [セキュリティコンテストのためのCTF問題集](https://www.amazon.co.jp/dp/B074888F88) (CTF problem collection) | ⭐⭐⭐ | - |
+| [入門セキュリティコンテスト ―― CTFを解きながら学ぶ実戦技術](https://www.amazon.co.jp/dp/4297131803) (Introduction to CTFs) | ⭐⭐ | Covers only the very basics |
+| [CTF特训营:技术详解、解题方法与竞赛技巧](https://www.amazon.co.jp/dp/7111657357) (CTF training camp, *in Chinese*) | ⭐⭐ | Advanced, so not for beginners. Broad coverage of older CTFs across all categories, including King of the Hill |
+
+### Physical security
+
+| Book | Rating | Comment |
+|---|---|---|
+| [物理セキュリティの実践 (ハッカーの技術書)](https://www.amazon.co.jp/dp/4781702562) (Physical security in practice) | - | - |
 
 ## References
 
