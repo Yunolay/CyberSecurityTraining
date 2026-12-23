@@ -35,11 +35,50 @@
 
 ### OffSec
 
+[コース・資格の一覧](https://www.offsec.com/courses/)
+
+#### ペネトレーションテスト・レッドチーム
+
 | 資格 | コース | 内容 |
 |---|---|---|
-| OSCP / OSCP+ | [PEN-200](https://www.offsec.com/courses/pen-200/) | OffSecのペネトレーションテスト資格の入り口。OSCPは無期限、「+」の[有効期限は3年](https://www.offsec.com/blog/everything-you-need-to-know-about-the-oscp-plus/) |
-| OSWE | [WEB-300](https://www.offsec.com/courses/web-300/) | Webアプリケーションのホワイトボックス診断とエクスプロイト開発 |
-| OSEP | [PEN-300](https://www.offsec.com/courses/pen-300/) | 検知回避と防御の突破 |
+| OSCP / OSCP+: OffSec Certified Professional | [PEN-200](https://www.offsec.com/courses/pen-200/) | ペネトレーションテストの基礎。OSCPは無期限、「+」の[有効期限は3年](https://www.offsec.com/blog/everything-you-need-to-know-about-the-oscp-plus/) |
+| OSEP: OffSec Experienced Penetration Tester | [PEN-300](https://www.offsec.com/courses/pen-300/) | 検知回避と防御の突破 |
+| OSWP: OffSec Wireless Professional | [PEN-210](https://www.offsec.com/courses/pen-210/) | 無線ネットワークへの攻撃 |
+| OSAI / OSAI+: OffSec AI Red Teamer | [AI-300](https://www.offsec.com/courses/ai-300/) | LLMやRAGを含むAIシステムのレッドチーム |
+
+#### Webアプリケーション
+
+| 資格 | コース | 内容 |
+|---|---|---|
+| OSWA: OffSec Web Assessor | [WEB-200](https://www.offsec.com/courses/web-200/) | Webアプリケーション診断の基礎 |
+| OSWE: OffSec Web Expert | [WEB-300](https://www.offsec.com/courses/web-300/) | ホワイトボックス診断とエクスプロイト開発 |
+
+#### エクスプロイト開発
+
+| 資格 | コース | 内容 |
+|---|---|---|
+| OSED: OffSec Exploit Developer | [EXP-301](https://www.offsec.com/courses/exp-301/) | セキュリティ緩和策を回避するエクスプロイトの作成 |
+| OSEE: OffSec Exploitation Expert | [EXP-401](https://www.offsec.com/courses/exp-401/) | 高度なWindowsエクスプロイト。OffSecの最難関コースで、対面講習のみ |
+
+#### 防御
+
+| 資格 | コース | 内容 |
+|---|---|---|
+| OSDA: OffSec Defense Analyst | [SOC-200](https://www.offsec.com/courses/soc-200/) | セキュリティ運用とSOC分析 |
+| OSTH: OffSec Threat Hunter | [TH-200](https://www.offsec.com/courses/th-200/) | 脅威ハンティング |
+| OSIR: OffSec Incident Responder | [IR-200](https://www.offsec.com/courses/ir-200/) | インシデント対応 |
+
+#### 入門・基礎
+
+| 資格 | コース | 内容 |
+|---|---|---|
+| OSCC-SEC: OffSec CyberCore Certified | [SEC-100](https://www.offsec.com/courses/sec-100/) | サイバーセキュリティの基礎 |
+| OSCC-SJD: OffSec CyberCore Certified | [SJD-100](https://www.offsec.com/courses/sjd-100/) | Javaのセキュア開発 |
+| KLCP: Kali Linux Certified Professional | [PEN-103](https://www.offsec.com/courses/pen-103/) | Kali Linuxの導入、設定、活用 |
+
+**[OSCE³](https://help.offsec.com/hc/en-us/articles/4403282452628-OSCE-FAQ)**(OffSec Certified Expert³)は、OSWE、OSEP、OSEDの3つを取得すると自動的に授与されます。
+
+OSMR(EXP-312、macOS)は2025年11月に試験の提供が[終了しました](https://help.offsec.com/hc/en-us/articles/41591722499604-OSMR-Certification-Exam-Changes-FAQ)。
 
 [GMOサイバーセキュリティ byイエラエ](https://gmo-cybersecurity.com/service/ierae-academy/oscp/)が、日本語でOSCP取得コースを提供しています。
 

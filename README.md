@@ -35,11 +35,50 @@ Each exam requires completing the matching Academy path first. See the [full lis
 
 ### OffSec
 
+See the [full list](https://www.offsec.com/courses/).
+
+#### Penetration testing and red teaming
+
 | Certification | Course | Focus |
 |---|---|---|
-| OSCP / OSCP+ | [PEN-200](https://www.offsec.com/courses/pen-200/) | OffSec's foundational penetration testing certification. OSCP does not expire; the "+" [lasts three years](https://www.offsec.com/blog/everything-you-need-to-know-about-the-oscp-plus/) |
-| OSWE | [WEB-300](https://www.offsec.com/courses/web-300/) | White-box web application testing and exploit development |
-| OSEP | [PEN-300](https://www.offsec.com/courses/pen-300/) | Evasion techniques and breaching defenses |
+| OSCP / OSCP+: OffSec Certified Professional | [PEN-200](https://www.offsec.com/courses/pen-200/) | Foundational penetration testing. OSCP does not expire; the "+" [lasts three years](https://www.offsec.com/blog/everything-you-need-to-know-about-the-oscp-plus/) |
+| OSEP: OffSec Experienced Penetration Tester | [PEN-300](https://www.offsec.com/courses/pen-300/) | Evasion techniques and breaching defenses |
+| OSWP: OffSec Wireless Professional | [PEN-210](https://www.offsec.com/courses/pen-210/) | Wireless network attacks |
+| OSAI / OSAI+: OffSec AI Red Teamer | [AI-300](https://www.offsec.com/courses/ai-300/) | Red teaming of AI systems, including LLMs and RAG pipelines |
+
+#### Web application security
+
+| Certification | Course | Focus |
+|---|---|---|
+| OSWA: OffSec Web Assessor | [WEB-200](https://www.offsec.com/courses/web-200/) | Foundations of web application assessment |
+| OSWE: OffSec Web Expert | [WEB-300](https://www.offsec.com/courses/web-300/) | White-box web application testing and exploit development |
+
+#### Exploit development
+
+| Certification | Course | Focus |
+|---|---|---|
+| OSED: OffSec Exploit Developer | [EXP-301](https://www.offsec.com/courses/exp-301/) | Custom exploits that bypass modern security mitigations |
+| OSEE: OffSec Exploitation Expert | [EXP-401](https://www.offsec.com/courses/exp-401/) | Advanced Windows exploitation. OffSec's most challenging course, taught in person only |
+
+#### Defense
+
+| Certification | Course | Focus |
+|---|---|---|
+| OSDA: OffSec Defense Analyst | [SOC-200](https://www.offsec.com/courses/soc-200/) | Security operations and SOC analysis |
+| OSTH: OffSec Threat Hunter | [TH-200](https://www.offsec.com/courses/th-200/) | Threat hunting |
+| OSIR: OffSec Incident Responder | [IR-200](https://www.offsec.com/courses/ir-200/) | Incident response |
+
+#### Fundamentals
+
+| Certification | Course | Focus |
+|---|---|---|
+| OSCC-SEC: OffSec CyberCore Certified | [SEC-100](https://www.offsec.com/courses/sec-100/) | Cybersecurity essentials |
+| OSCC-SJD: OffSec CyberCore Certified | [SJD-100](https://www.offsec.com/courses/sjd-100/) | Secure Java development |
+| KLCP: Kali Linux Certified Professional | [PEN-103](https://www.offsec.com/courses/pen-103/) | Kali Linux installation, configuration, and use |
+
+**[OSCE³](https://help.offsec.com/hc/en-us/articles/4403282452628-OSCE-FAQ)** (OffSec Certified Expert³) is awarded automatically to anyone who earns OSWE, OSEP, and OSED.
+
+OSMR (EXP-312, macOS) is [no longer offered](https://help.offsec.com/hc/en-us/articles/41591722499604-OSMR-Certification-Exam-Changes-FAQ); its exam ended in November 2025.
 
 For Japanese speakers, [GMO Cybersecurity by Ierae](https://gmo-cybersecurity.com/service/ierae-academy/oscp/) offers an OSCP course in Japanese.
 
