@@ -23,6 +23,29 @@ A curated list of platforms, certifications, videos, CTFs, and books for learnin
 
 ## Certifications
 
+### TryHackMe (start here)
+
+Hands-on exams for people starting out, each with a matching learning path. See the [full list](https://tryhackme.com/certifications).
+
+Suggested order: **SEC0 → SEC1 → PT1** (offensive) or **SAL1** (defensive). If you already know networking and operating systems, start with SEC1.
+
+| Certification | Learning path | Focus |
+|---|---|---|
+| [SEC0: Pre Security](https://tryhackme.com/certification/pre-security) | Pre Security | Complete beginners: networking, operating systems, and how the web works |
+| [SEC1: Cyber Security 101](https://tryhackme.com/certification/cyber-security-101) | Cyber Security 101 | Security basics, both offensive and defensive |
+| [PT1: Junior Penetration Tester](https://tryhackme.com/certification/junior-penetration-tester) | Jr Penetration Tester | Offensive track: 48-hour practical exam on web, network, and Active Directory targets, with a graded report |
+| [SAL1: Security Analyst Level 1](https://tryhackme.com/certification/security-analyst-level-1) | SOC Level 1 | Defensive track: alert triage and incident reports in a SOC simulator |
+
+Next steps after the basics:
+
+| Certification | Focus |
+|---|---|
+| [WEB1: Web App Pentester Level 1](https://tryhackme.com/certification/web-application-pentester-level-1) | Web application testing |
+| [PT2: Penetration Tester Level 2](https://tryhackme.com/certification/penetration-tester-level-2) | Advanced penetration testing |
+| [SAL2: Security Analyst Level 2](https://tryhackme.com/certification/security-analyst-level-2) | Advanced SOC investigation and threat hunting |
+| [WinIR: Windows Incident Responder](https://tryhackme.com/certification/windows-incident-responder) | Incident response on Windows |
+| [AI1: AI Security Level 1](https://tryhackme.com/certification/ai-security) | Attacking and defending AI systems |
+
 ### Hack The Box
 
 Each exam requires completing the matching Academy path first. See the [full list](https://academy.hackthebox.com/preview/certifications).

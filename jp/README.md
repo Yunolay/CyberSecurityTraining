@@ -23,6 +23,29 @@
 
 ## 資格
 
+### TryHackMe(入門におすすめ)
+
+これから始める人に向いた実技中心の資格で、それぞれに対応する学習パスがあります。[資格の一覧](https://tryhackme.com/certifications)
+
+おすすめの順番: **SEC0 → SEC1 → PT1**(攻撃側)または **SAL1**(防御側)。ネットワークとOSの基礎がある人は、SEC1から始められます。
+
+| 資格 | 学習パス | 内容 |
+|---|---|---|
+| [SEC0: Pre Security](https://tryhackme.com/certification/pre-security) | Pre Security | 完全な初心者向け。ネットワーク、OS、Webの仕組み |
+| [SEC1: Cyber Security 101](https://tryhackme.com/certification/cyber-security-101) | Cyber Security 101 | 攻撃・防御両面のセキュリティの基礎 |
+| [PT1: Junior Penetration Tester](https://tryhackme.com/certification/junior-penetration-tester) | Jr Penetration Tester | 攻撃側の入門。Web、ネットワーク、Active Directoryを対象とする48時間の実技試験で、報告書も採点される |
+| [SAL1: Security Analyst Level 1](https://tryhackme.com/certification/security-analyst-level-1) | SOC Level 1 | 防御側の入門。SOCシミュレーターでのアラート対応とインシデント報告 |
+
+基礎を終えた後の次のステップ:
+
+| 資格 | 内容 |
+|---|---|
+| [WEB1: Web App Pentester Level 1](https://tryhackme.com/certification/web-application-pentester-level-1) | Webアプリケーション診断 |
+| [PT2: Penetration Tester Level 2](https://tryhackme.com/certification/penetration-tester-level-2) | 高度なペネトレーションテスト |
+| [SAL2: Security Analyst Level 2](https://tryhackme.com/certification/security-analyst-level-2) | 高度なSOC調査と脅威ハンティング |
+| [WinIR: Windows Incident Responder](https://tryhackme.com/certification/windows-incident-responder) | Windowsのインシデント対応 |
+| [AI1: AI Security Level 1](https://tryhackme.com/certification/ai-security) | AIシステムへの攻撃と防御 |
+
 ### Hack The Box
 
 受験するには、対応するAcademyのコースを先に修了する必要があります。[資格の一覧](https://academy.hackthebox.com/preview/certifications)
