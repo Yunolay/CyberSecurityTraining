@@ -300,7 +300,7 @@ Apprenticeは、対応するExpertコースの入門部分です。Expertも基�
 
 | 書籍 | コメント |
 |---|---|
-| [サイバーセキュリティテスト完全ガイド ~Kali Linuxによるペネトレーションテスト~](https://www.amazon.co.jp/dp/4839959552) | 入門書としてとても良い。1版と2版で内容がかなり変わるが、2版でよいと思う |
+| [サイバーセキュリティテスト完全ガイド Kali Linuxによるペネトレーションテスト](https://www.amazon.co.jp/dp/4839959552) | 入門書としてとても良い。1版と2版で内容がかなり変わるが、2版でよいと思う |
 | [Pentesting Active Directory and Windows-based Infrastructure](https://www.amazon.co.jp/dp/1804611360) | オンプレADに対する攻撃が網羅的に書いてある |
 | [権限上々↑↑](https://booth.pm/ja/items/4837707) | Windowsの権限昇格に焦点を当てた解説書。セキュリティの基礎知識と、悪用事例もある権限昇格の例を3つ解説 |
 | [Evading EDR: The Definitive Guide to Defeating Endpoint Detection Systems](https://www.amazon.co.jp/dp/B0BZH1RTVB) | - |

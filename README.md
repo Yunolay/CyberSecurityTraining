@@ -302,7 +302,7 @@ Books are in Japanese unless noted.
 
 | Book | Comment |
 |---|---|
-| [サイバーセキュリティテスト完全ガイド ~Kali Linuxによるペネトレーションテスト~](https://www.amazon.co.jp/dp/4839959552) (Penetration testing with Kali Linux) | A very good introduction; the two editions differ a lot, and the 2nd is the one to get |
+| [サイバーセキュリティテスト完全ガイド Kali Linuxによるペネトレーションテスト](https://www.amazon.co.jp/dp/4839959552) (Penetration testing with Kali Linux) | A very good introduction; the two editions differ a lot, and the 2nd is the one to get |
 | [Pentesting Active Directory and Windows-based Infrastructure](https://www.amazon.co.jp/dp/1804611360) (*in English*) | Comprehensive coverage of attacks on on-premises Active Directory |
 | [権限上々↑↑](https://booth.pm/ja/items/4837707) (Windows privilege escalation) | Windows security fundamentals and three privilege escalation examples, including ones abused in the wild |
 | [Evading EDR: The Definitive Guide to Defeating Endpoint Detection Systems](https://www.amazon.co.jp/dp/B0BZH1RTVB) (*in English*) | - |
