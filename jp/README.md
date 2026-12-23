@@ -7,6 +7,7 @@
 - [学習プラットフォーム](#学習プラットフォーム)
 - [資格](#資格)
 - [YouTube](#youtube)
+- [カンファレンス](#カンファレンス)
 - [CTF](#ctf)
 - [書籍](#書籍)
 - [参考サイト](#参考サイト)
@@ -144,8 +145,6 @@ Apprenticeは、対応するExpertコースの入門部分です。Expertも基�
 
 ## YouTube
 
-### 配信者
-
 - [IppSec](https://www.youtube.com/@ippsec)([X](https://x.com/ippsec))
 - [John Hammond](https://www.youtube.com/@_JohnHammond)
 - [LiveOverflow](https://www.youtube.com/@LiveOverflow)
@@ -153,10 +152,104 @@ Apprenticeは、対応するExpertコースの入門部分です。Expertも基�
 - [geohot](https://www.youtube.com/@geohotarchive)([Twitch](https://www.twitch.tv/georgehotz)、[Instagram](https://www.instagram.com/georgehotz/))
 - [kurenaif](https://www.youtube.com/@kurenaif)(日本語)
 
-### カンファレンス
+## カンファレンス
 
-- [Black Hat](https://www.youtube.com/@BlackHatOfficialYT): 米国、欧州、アジアで開催されるセキュリティ研究の国際会議
-- [CODE BLUE](https://www.youtube.com/@CODEBLUE_jp): 日本発の国際セキュリティ会議
+講演動画を無料で公開しているものも多くあります。日程と開催地は各公式サイトで確認してください。
+
+### 大規模な国際会議
+
+| 名称 | 開催地 | 内容 | 動画 |
+|---|---|---|---|
+| [Black Hat](https://www.blackhat.com/) | 米国、欧州、アジア | セキュリティ研究の発表とトレーニング | [YouTube](https://www.youtube.com/@BlackHatOfficialYT) |
+| [DEF CON](https://defcon.org/) | 米国 ラスベガス | VillageやCTFもあるハッカーの祭典。[メディアアーカイブ](https://media.defcon.org/) | [YouTube](https://www.youtube.com/@DEFCONConference) |
+| [RSAC](https://www.rsaconference.com/) | 米国 サンフランシスコ | 業界・企業向けのセキュリティ全般 | [YouTube](https://www.youtube.com/user/RSAConference) |
+| [Chaos Communication Congress](https://events.ccc.de/) | ドイツ | ハッキング、技術、社会 | [YouTube](https://www.youtube.com/@mediacccde) |
+| [OWASP Global AppSec](https://owasp.org/events/) | 世界各地 | アプリケーションセキュリティ | [YouTube](https://www.youtube.com/@OWASPGLOBAL) |
+| [Security BSides](https://bsides.org/) | 世界各地 | コミュニティ運営の地域イベント | - |
+
+### 攻撃技術・エクスプロイト
+
+| 名称 | 開催地 | 内容 | 動画 |
+|---|---|---|---|
+| [OffensiveCon](https://www.offensivecon.org/) | ドイツ ベルリン | 脆弱性研究とエクスプロイト | [YouTube](https://www.youtube.com/@OffensiveCon) |
+| [REcon](https://recon.cx/) | カナダ モントリオール | リバースエンジニアリングとエクスプロイト | [YouTube](https://www.youtube.com/@reconmtl) |
+| [RE//verse](https://re-verse.io/) | 米国 | リバースエンジニアリング、脆弱性研究、マルウェア解析 | [YouTube](https://www.youtube.com/@REverseConf) |
+| [Hexacon](https://www.hexacon.fr/) | フランス パリ | オフェンシブセキュリティ | - |
+| [TyphoonCon](https://typhooncon.com/) | 韓国 ソウル | オフェンシブセキュリティ | [YouTube](https://www.youtube.com/@ssdsecuredisclosure) |
+| [POC](https://powerofcommunity.net/) | 韓国 | 技術重視のセキュリティ・ハッキング研究 | - |
+| [Zer0Con](https://zer0con.org/) | 韓国 | 脆弱性の発見と悪用。POC主催の非公開型 | - |
+| [CanSecWest](https://secwest.net/) | カナダ バンクーバー | 実践的なセキュリティ研究 | [YouTube](https://www.youtube.com/channel/UCUHIyEoUQupzqdMYzOhTfBw) |
+| [DistrictCon](https://www.districtcon.org/) | 米国 ワシントンD.C. | 作る人と壊す人のハッカーカンファレンス | [YouTube](https://www.youtube.com/@DistrictCon) |
+| [SO-CON](https://specterops.io/so-con/) | 米国 | アイデンティティと攻撃経路。SpecterOps主催 | [YouTube](https://www.youtube.com/channel/UCWMKKqCCQkUjU8dIyiL1yhQ) |
+| [x33fcon](https://www.x33fcon.com/) | ポーランド グディニャ | レッド・ブルー・パープルチーム | [YouTube](https://www.youtube.com/@x33fcon) |
+
+### アジア
+
+| 名称 | 開催地 | 内容 | 動画 |
+|---|---|---|---|
+| [SINCON](https://www.infosec-city.com/) | シンガポール | 技術講演とワークショップ。Infosec In the City主催 | [YouTube](https://www.youtube.com/@InfosecIntheCity) |
+| [Off-By-One](https://offbyone.sg/) | シンガポール | コミュニティ主体のセキュリティ会議 | [YouTube](https://www.youtube.com/@offbyoneconf) |
+| [HITCON](https://hitcon.org/) | 台湾 | ハッカーコミュニティの会議 | - |
+| [Nullcon](https://nullcon.net/) | インド、ドイツ | セキュリティ研究、トレーニング、CTF | [YouTube](https://www.youtube.com/@nullcon) |
+| [HITB (Hack In The Box)](https://www.youtube.com/@hitbsecconf) | アジア、欧州、中東 | YouTubeの講演アーカイブ | [YouTube](https://www.youtube.com/@hitbsecconf) |
+
+### 日本
+
+| 名称 | 開催地 | 内容 | 動画 |
+|---|---|---|---|
+| [CODE BLUE](https://codeblue.jp/) | 東京 | 国際セキュリティ会議 | [YouTube](https://www.youtube.com/@CODEBLUE_jp) |
+| [SECCON](https://www.seccon.jp/) | 日本 | CTFとカンファレンス | - |
+| [JSAC](https://jsac.jpcert.or.jp/) | 東京 | インシデントの分析と対応。JPCERT/CC主催 | [YouTube](https://www.youtube.com/channel/UCg3LUVPVFZMoMS0UFYVOdeg) |
+| [AVTOKYO](https://www.avtokyo.org/) | 東京 | お酒を楽しむハッカーイベント「no drink, no hack」 | - |
+| [BSides Tokyo](https://bsides.tokyo/) | 東京 | コミュニティ運営のSecurity BSides | - |
+
+### ヨーロッパ
+
+| 名称 | 開催地 | 内容 | 動画 |
+|---|---|---|---|
+| [TROOPERS](https://troopers.de/) | ドイツ ハイデルベルク | 攻撃と防御の研究。ERNW主催 | [YouTube](https://www.youtube.com/@TROOPERScon) |
+| [Insomni'hack](https://www.insomnihack.ch/) | スイス | 会議とハッキングコンテスト | [YouTube](https://www.youtube.com/user/scrtinsomnihack) |
+| [44CON](https://44con.com/) | 英国 ロンドン | 技術講演とトレーニング | [YouTube](https://www.youtube.com/@44contv) |
+| [SSTIC](https://www.sstic.org/) | フランス レンヌ | 技術的なセキュリティ研究(主にフランス語) | - |
+| [leHACK](https://lehack.org/) | フランス パリ | ハッカーの祭典 | [YouTube](https://www.youtube.com/user/hzvprod) |
+| [GreHack](https://grehack.fr/) | フランス グルノーブル | 会議とCTF | [YouTube](https://www.youtube.com/channel/UCXpdxLSDlJmgphPCRK9kR_Q) |
+| [BruCON](https://www.brucon.org/) | ベルギー | セキュリティ・ハッカー会議 | [YouTube](https://www.youtube.com/@brucontalks) |
+| [hack.lu](https://hack.lu/) | ルクセンブルク | オープンなセキュリティ会議 | - |
+| [No Hat](https://www.nohat.it/) | イタリア ベルガモ | 技術的なセキュリティ研究 | [YouTube](https://www.youtube.com/@BITMHacklab) |
+| [RomHack](https://romhack.io/) | イタリア | 会議、トレーニング、ハッカーキャンプ | [YouTube](https://www.youtube.com/channel/UC39Pjl50UdfIroKa-CHeaxw) |
+| [RootedCON](https://www.rootedcon.com/) | スペイン | スペイン語圏のセキュリティ会議 | - |
+| [Security Fest](https://securityfest.com/) | スウェーデン ヨーテボリ | 1トラック制の技術会議 | [YouTube](https://www.youtube.com/@securityfest) |
+| [Disobey](https://disobey.fi/) | フィンランド | 北欧のハッカーイベント | [YouTube](https://www.youtube.com/channel/UCOtuVFYdy-Bu0zQ0rRyhQzg) |
+
+### 南北アメリカ
+
+| 名称 | 開催地 | 内容 | 動画 |
+|---|---|---|---|
+| [NorthSec](https://nsec.io/) | カナダ モントリオール | 会議、トレーニング、CTF | [YouTube](https://www.youtube.com/c/NorthSecIo) |
+| [SecTor](https://www.blackhat.com/sector/) | カナダ トロント | Black Hat系列のセキュリティ会議 | - |
+| [Wild West Hackin' Fest](https://wildwesthackinfest.com/) | 米国 | 教育と実践を重視した会議 | [YouTube](https://www.youtube.com/@WildWestHackinFest) |
+| [Ekoparty](https://ekoparty.org/) | アルゼンチン ブエノスアイレス | 中南米最大のハッキング会議 | [YouTube](https://www.youtube.com/@ekopartyconference) |
+
+### 専門分野
+
+| 名称 | 開催地 | 内容 | 動画 |
+|---|---|---|---|
+| [hardwear.io](https://hardwear.io/) | オランダ、米国 | ハードウェアセキュリティ | [YouTube](https://www.youtube.com/@hardweario) |
+| [Objective by the Sea](https://objectivebythesea.org/) | 開催地は変動 | Appleプラットフォームのセキュリティ | - |
+| [fwd:cloudsec](https://fwdcloudsec.org/) | 北米、欧州 | クラウドセキュリティ | [YouTube](https://www.youtube.com/@fwdcloudsec) |
+| [Botconf](https://www.botconf.eu/) | 欧州 | ボットネットとマルウェア | - |
+| [Virus Bulletin](https://www.virusbulletin.com/conference/) | 開催地は変動 | マルウェアと脅威インテリジェンス | - |
+| [LABScon](https://www.labscon.io/) | 米国 | 脅威リサーチ。SentinelLABS主催 | - |
+| [FIRST Conference](https://www.first.org/conference/) | 開催地は変動 | インシデント対応とCSIRT | [YouTube](https://www.youtube.com/c/FIRSTdotorg) |
+
+### 学術会議
+
+| 名称 | 開催地 | 内容 | 動画 |
+|---|---|---|---|
+| [USENIX Security](https://www.usenix.org/conferences) | 開催地は変動 | システム・ネットワークセキュリティ | [YouTube](https://www.youtube.com/@USENIX) |
+| [IEEE S&P](https://www.ieee-security.org/) | 米国 | セキュリティとプライバシー | - |
+| [ACM CCS](https://www.sigsac.org/ccs.html) | 開催地は変動 | コンピュータ・通信セキュリティ | - |
+| [NDSS](https://www.ndss-symposium.org/) | 米国 サンディエゴ | ネットワーク・分散システムのセキュリティ | [YouTube](https://www.youtube.com/@NDSSSymposium) |
 
 ## CTF
 

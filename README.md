@@ -7,6 +7,7 @@ A curated list of platforms, certifications, videos, CTFs, and books for learnin
 - [Platforms](#platforms)
 - [Certifications](#certifications)
 - [YouTube](#youtube)
+- [Conferences](#conferences)
 - [CTF](#ctf)
 - [Books](#books)
 - [References](#references)
@@ -144,8 +145,6 @@ Two achievement certifications are awarded for completing a set: **CRTE** (Cloud
 
 ## YouTube
 
-### Creators
-
 - [IppSec](https://www.youtube.com/@ippsec) ([X](https://x.com/ippsec))
 - [John Hammond](https://www.youtube.com/@_JohnHammond)
 - [LiveOverflow](https://www.youtube.com/@LiveOverflow)
@@ -153,10 +152,104 @@ Two achievement certifications are awarded for completing a set: **CRTE** (Cloud
 - [geohot](https://www.youtube.com/@geohotarchive) ([Twitch](https://www.twitch.tv/georgehotz), [Instagram](https://www.instagram.com/georgehotz/))
 - [kurenaif](https://www.youtube.com/@kurenaif) (Japanese)
 
-### Conferences
+## Conferences
 
-- [Black Hat](https://www.youtube.com/@BlackHatOfficialYT): security research briefings held in the United States, Europe, and Asia
-- [CODE BLUE](https://www.youtube.com/@CODEBLUE_jp): international security conference in Japan
+Many of these publish their talks for free. Check each site for current dates and locations.
+
+### Major international events
+
+| Conference | Location | Focus | Videos |
+|---|---|---|---|
+| [Black Hat](https://www.blackhat.com/) | US, Europe, Asia | Security research briefings and training | [YouTube](https://www.youtube.com/@BlackHatOfficialYT) |
+| [DEF CON](https://defcon.org/) | Las Vegas, US | Hacker convention with villages and CTFs; [media archive](https://media.defcon.org/) | [YouTube](https://www.youtube.com/@DEFCONConference) |
+| [RSAC](https://www.rsaconference.com/) | San Francisco, US | Industry and enterprise security | [YouTube](https://www.youtube.com/user/RSAConference) |
+| [Chaos Communication Congress](https://events.ccc.de/) | Germany | Hacking, technology, and society | [YouTube](https://www.youtube.com/@mediacccde) |
+| [OWASP Global AppSec](https://owasp.org/events/) | Worldwide | Application security | [YouTube](https://www.youtube.com/@OWASPGLOBAL) |
+| [Security BSides](https://bsides.org/) | Worldwide | Community-run local events | - |
+
+### Offensive security and exploitation
+
+| Conference | Location | Focus | Videos |
+|---|---|---|---|
+| [OffensiveCon](https://www.offensivecon.org/) | Berlin, Germany | Vulnerability research and exploitation | [YouTube](https://www.youtube.com/@OffensiveCon) |
+| [REcon](https://recon.cx/) | Montreal, Canada | Reverse engineering and exploitation | [YouTube](https://www.youtube.com/@reconmtl) |
+| [RE//verse](https://re-verse.io/) | US | Reverse engineering, vulnerability research, and malware analysis | [YouTube](https://www.youtube.com/@REverseConf) |
+| [Hexacon](https://www.hexacon.fr/) | Paris, France | Offensive security | - |
+| [TyphoonCon](https://typhooncon.com/) | Seoul, South Korea | Offensive security | [YouTube](https://www.youtube.com/@ssdsecuredisclosure) |
+| [POC](https://powerofcommunity.net/) | South Korea | Technical security and hacking research | - |
+| [Zer0Con](https://zer0con.org/) | South Korea | Finding and exploiting vulnerabilities; closed event by POC | - |
+| [CanSecWest](https://secwest.net/) | Vancouver, Canada | Applied security research | [YouTube](https://www.youtube.com/channel/UCUHIyEoUQupzqdMYzOhTfBw) |
+| [DistrictCon](https://www.districtcon.org/) | Washington, D.C., US | Hacker conference for builders and breakers | [YouTube](https://www.youtube.com/@DistrictCon) |
+| [SO-CON](https://specterops.io/so-con/) | US | Identity and attack paths, by SpecterOps | [YouTube](https://www.youtube.com/channel/UCWMKKqCCQkUjU8dIyiL1yhQ) |
+| [x33fcon](https://www.x33fcon.com/) | Gdynia, Poland | Red, blue, and purple teaming | [YouTube](https://www.youtube.com/@x33fcon) |
+
+### Asia
+
+| Conference | Location | Focus | Videos |
+|---|---|---|---|
+| [SINCON](https://www.infosec-city.com/) | Singapore | Technical talks and workshops, by Infosec In the City | [YouTube](https://www.youtube.com/@InfosecIntheCity) |
+| [Off-By-One](https://offbyone.sg/) | Singapore | Community security conference | [YouTube](https://www.youtube.com/@offbyoneconf) |
+| [HITCON](https://hitcon.org/) | Taiwan | Hacker community conference | - |
+| [Nullcon](https://nullcon.net/) | India, Germany | Security research, training, and CTFs | [YouTube](https://www.youtube.com/@nullcon) |
+| [HITB (Hack In The Box)](https://www.youtube.com/@hitbsecconf) | Asia, Europe, Middle East | Talk archive on YouTube | [YouTube](https://www.youtube.com/@hitbsecconf) |
+
+### Japan
+
+| Conference | Location | Focus | Videos |
+|---|---|---|---|
+| [CODE BLUE](https://codeblue.jp/) | Tokyo | International security conference | [YouTube](https://www.youtube.com/@CODEBLUE_jp) |
+| [SECCON](https://www.seccon.jp/) | Japan | CTF and conference | - |
+| [JSAC](https://jsac.jpcert.or.jp/) | Tokyo | Incident analysis and response, by JPCERT/CC | [YouTube](https://www.youtube.com/channel/UCg3LUVPVFZMoMS0UFYVOdeg) |
+| [AVTOKYO](https://www.avtokyo.org/) | Tokyo | Hacker party: "no drink, no hack" | - |
+| [BSides Tokyo](https://bsides.tokyo/) | Tokyo | Community-run Security BSides event | - |
+
+### Europe
+
+| Conference | Location | Focus | Videos |
+|---|---|---|---|
+| [TROOPERS](https://troopers.de/) | Heidelberg, Germany | Attack and defense research, by ERNW | [YouTube](https://www.youtube.com/@TROOPERScon) |
+| [Insomni'hack](https://www.insomnihack.ch/) | Switzerland | Conference and hacking contest | [YouTube](https://www.youtube.com/user/scrtinsomnihack) |
+| [44CON](https://44con.com/) | London, UK | Technical security talks and training | [YouTube](https://www.youtube.com/@44contv) |
+| [SSTIC](https://www.sstic.org/) | Rennes, France | Technical security research (mostly in French) | - |
+| [leHACK](https://lehack.org/) | Paris, France | Hacker convention | [YouTube](https://www.youtube.com/user/hzvprod) |
+| [GreHack](https://grehack.fr/) | Grenoble, France | Conference and CTF | [YouTube](https://www.youtube.com/channel/UCXpdxLSDlJmgphPCRK9kR_Q) |
+| [BruCON](https://www.brucon.org/) | Belgium | Security and hacker conference | [YouTube](https://www.youtube.com/@brucontalks) |
+| [hack.lu](https://hack.lu/) | Luxembourg | Open security convention | - |
+| [No Hat](https://www.nohat.it/) | Bergamo, Italy | Technical security research | [YouTube](https://www.youtube.com/@BITMHacklab) |
+| [RomHack](https://romhack.io/) | Italy | Conference, training, and hacker camp | [YouTube](https://www.youtube.com/channel/UC39Pjl50UdfIroKa-CHeaxw) |
+| [RootedCON](https://www.rootedcon.com/) | Spain | Security conference in Spanish | - |
+| [Security Fest](https://securityfest.com/) | Gothenburg, Sweden | Single-track technical conference | [YouTube](https://www.youtube.com/@securityfest) |
+| [Disobey](https://disobey.fi/) | Finland | Nordic hacker event | [YouTube](https://www.youtube.com/channel/UCOtuVFYdy-Bu0zQ0rRyhQzg) |
+
+### Americas
+
+| Conference | Location | Focus | Videos |
+|---|---|---|---|
+| [NorthSec](https://nsec.io/) | Montreal, Canada | Conference, training, and CTF | [YouTube](https://www.youtube.com/c/NorthSecIo) |
+| [SecTor](https://www.blackhat.com/sector/) | Toronto, Canada | Security conference by Black Hat | - |
+| [Wild West Hackin' Fest](https://wildwesthackinfest.com/) | US | Hands-on, education-focused conference | [YouTube](https://www.youtube.com/@WildWestHackinFest) |
+| [Ekoparty](https://ekoparty.org/) | Buenos Aires, Argentina | Largest hacking conference in Latin America | [YouTube](https://www.youtube.com/@ekopartyconference) |
+
+### Specialized topics
+
+| Conference | Location | Focus | Videos |
+|---|---|---|---|
+| [hardwear.io](https://hardwear.io/) | Netherlands, US | Hardware security | [YouTube](https://www.youtube.com/@hardweario) |
+| [Objective by the Sea](https://objectivebythesea.org/) | Varies | Apple platform security | - |
+| [fwd:cloudsec](https://fwdcloudsec.org/) | North America, Europe | Cloud security | [YouTube](https://www.youtube.com/@fwdcloudsec) |
+| [Botconf](https://www.botconf.eu/) | Europe | Botnets and malware | - |
+| [Virus Bulletin](https://www.virusbulletin.com/conference/) | Varies | Malware and threat intelligence | - |
+| [LABScon](https://www.labscon.io/) | US | Threat research, by SentinelLABS | - |
+| [FIRST Conference](https://www.first.org/conference/) | Varies | Incident response and CSIRTs | [YouTube](https://www.youtube.com/c/FIRSTdotorg) |
+
+### Academic
+
+| Conference | Location | Focus | Videos |
+|---|---|---|---|
+| [USENIX Security](https://www.usenix.org/conferences) | Varies | Systems and network security | [YouTube](https://www.youtube.com/@USENIX) |
+| [IEEE S&P](https://www.ieee-security.org/) | US | Security and privacy | - |
+| [ACM CCS](https://www.sigsac.org/ccs.html) | Varies | Computer and communications security | - |
+| [NDSS](https://www.ndss-symposium.org/) | San Diego, US | Network and distributed system security | [YouTube](https://www.youtube.com/@NDSSSymposium) |
 
 ## CTF
 
