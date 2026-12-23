@@ -260,14 +260,14 @@ Many of these publish their talks for free. Check each site for current dates an
 
 ## Books
 
-Books are in Japanese unless noted.
+Books listed under a Japanese title are in Japanese; an English description follows in parentheses.
 
 ### Programming
 
 | Book | Comment |
 |---|---|
-| [リーダブルコード ―より良いコードを書くためのシンプルで実践的なテクニック](https://www.amazon.co.jp/dp/4873115655) (The Art of Readable Code) | Known for calling the "never use multiple return statements" rule nonsense ([source](https://x.com/Comamoca_/status/1562716789254934528)) |
-| [サイバーセキュリティプログラミング 第2版 ―Pythonで学ぶハッカーの思考](https://www.amazon.co.jp/dp/4873119731) (Black Hat Python, 2nd edition) | - |
+| [The Art of Readable Code](https://www.amazon.com/dp/0596802293) | Known for calling the "never use multiple return statements" rule nonsense ([source](https://x.com/Comamoca_/status/1562716789254934528)) |
+| [Black Hat Python, 2nd Edition](https://nostarch.com/black-hat-python2E) | - |
 
 ### Networking
 
@@ -282,7 +282,7 @@ Books are in Japanese unless noted.
 |---|---|
 | [解題pwnable セキュリティコンテストに挑戦しよう!](https://www.amazon.co.jp/dp/B08Q3JKBR3) (Pwnable challenges explained) | Covers simple buffer overflows through heap exploitation; a commercial edition of a self-published book by ksn |
 | [解析魔法少女 美咲ちゃん マジカル・オープン!](https://www.amazon.co.jp/dp/4798008532) (Reverse engineering and cracking) | A great book that teaches binary cracking through conversations with a little sister |
-| [Hacking: 美しき策謀 第2版 ―脆弱性攻撃の理論と実際](https://www.amazon.co.jp/dp/4873115140) (Hacking: The Art of Exploitation, 2nd edition) | Mainly covers format string bugs; well regarded for the mindset it teaches |
+| [Hacking: The Art of Exploitation, 2nd Edition](https://nostarch.com/hacking2.htm) | Mainly covers format string bugs; well regarded for the mindset it teaches |
 | [デバッガによるx86プログラム解析入門【x64対応版】](https://www.amazon.co.jp/dp/B07H2VDJYD) (x86/x64 program analysis with a debugger) | - |
 | [リバースエンジニアリングツールGhidra実践ガイド](https://www.amazon.co.jp/dp/B08GFXDL8S) (Practical guide to Ghidra) | Honestly, Ghidra is better learned by using it, but you may discover handy features here |
 
@@ -302,10 +302,10 @@ Books are in Japanese unless noted.
 
 | Book | Comment |
 |---|---|
-| [サイバーセキュリティテスト完全ガイド Kali Linuxによるペネトレーションテスト](https://www.amazon.co.jp/dp/4839959552) (Penetration testing with Kali Linux) | A very good introduction; the two editions differ a lot, and the 2nd is the one to get |
-| [Pentesting Active Directory and Windows-based Infrastructure](https://www.amazon.co.jp/dp/1804611360) (*in English*) | Comprehensive coverage of attacks on on-premises Active Directory |
+| [The Hacker Playbook 2: Practical Guide to Penetration Testing](https://www.amazon.com/dp/1512214566) | A very good introduction; the two editions differ a lot, and the 2nd is the one to get |
+| [Pentesting Active Directory and Windows-based Infrastructure](https://www.amazon.com/dp/1804611360) | Comprehensive coverage of attacks on on-premises Active Directory |
 | [権限上々↑↑](https://booth.pm/ja/items/4837707) (Windows privilege escalation) | Windows security fundamentals and three privilege escalation examples, including ones abused in the wild |
-| [Evading EDR: The Definitive Guide to Defeating Endpoint Detection Systems](https://www.amazon.co.jp/dp/B0BZH1RTVB) (*in English*) | - |
+| [Evading EDR: The Definitive Guide to Defeating Endpoint Detection Systems](https://nostarch.com/evading-edr) | - |
 | [ミミミミミッミ](https://booth.pm/ja/items/1861943) (Mimikatz) | In-depth look at Mimikatz, from how it works to detection evasion |
 
 ### OSINT
